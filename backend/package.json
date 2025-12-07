@@ -1,0 +1,12 @@
+{ "name": "libros-backend",
+  "version": "0.1",
+  "description": "A sample project to learn Node.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "author": "Gemma Fernandez",
+  "license": "GPL-2.0-only",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
